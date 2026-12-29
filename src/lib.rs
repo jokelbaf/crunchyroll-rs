@@ -157,6 +157,7 @@ pub mod feed;
 pub mod list;
 pub mod locale;
 pub mod media;
+pub mod news;
 pub mod parse;
 pub mod payment;
 pub mod profile;
